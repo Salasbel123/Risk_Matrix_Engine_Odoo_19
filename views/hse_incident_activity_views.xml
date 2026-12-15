@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_hse_incident_activity" model="ir.ui.view">
+        <field name="name">hse.incident.activity</field>
+        <field name="model">hse.incident</field>
+        <field name="arch" type="xml">
+            <activity string="Incident Activities">
+                <templates>
+                    <div t-name="activity-box">
+                        <div>
+                            <field name="name" display="full"/>
+                            <field name="risk_level" widget="badge" 
+                                   decoration-danger="risk_level in ('high', 'extreme')" 
+                                   decoration-warning="risk_level == 'medium'" 
+                                   decoration-success="risk_level == 'low'"/>
+                            <field name="state" widget="badge"/>
+                        </div>
+                    </div>
+                </templates>
+            </activity>
+        </field>
+    </record>
+</odoo>

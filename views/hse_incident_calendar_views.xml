@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_hse_incident_calendar" model="ir.ui.view">
+        <field name="name">hse.incident.calendar</field>
+        <field name="model">hse.incident</field>
+        <field name="arch" type="xml">
+            <!-- يعتمد التقويم على تاريخ إنشاء الحادث (create_date) -->
+            <calendar string="Incidents Timeline" date_start="create_date" color="risk_level" mode="month" quick_create="0">
+                <field name="name"/>
+                <field name="state"/>
+                <field name="risk_level" filters="1"/>
+            </calendar>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <data>
+        <!-- 1. واجهة لوحة البطاقات (Kanban View) -->
+        <record id="view_hse_incident_kanban" model="ir.ui.view">
+            <field name="name">hse.incident.kanban</field>
+            <field name="model">hse.incident</field>
+            <field name="arch" type="xml">
+                <kanban default_group_by="state" class="o_kanban_small_column">
+                    <field name="name"/>
+                    <field name="state"/>
+                    <field name="risk_score"/>
+                    <field name="risk_level"/>
+                    <field name="color"/>
+                    <templates>
+                        <t t-name="card">
+                            <div t-attf-class="oe_kanban_global_click oe_kanban_color_#{record.color.raw_value}">
+                                <div class="oe_kanban_content">
+                                    <div class="o_kanban_record_title">
+                                        <strong><field name="name"/></strong>
+                                    </div>
+                                    <div class="text-muted">
+                                        Risk Score: <field name="risk_score"/>
+                                    </div>
+                                    <div class="mt-2">
+                                        <field name="risk_level" widget="badge" 
+                                               decoration-success="risk_level == 'low'" 
+                                               decoration-warning="risk_level == 'medium'" 
+                                               decoration-danger="risk_level in ('high', 'extreme')"/>
+                                    </div>
+                                </div>
+                            </div>
+                        </t>
+                    </templates>
+                </kanban>
+            </field>
+        </record>
+
+        <!-- 2. الأكشن لفتح الكانبان بشكل منفصل -->
+        <record id="action_hse_incident_kanban" model="ir.actions.act_window">
+            <field name="name">Kanban Board</field>
+            <field name="res_model">hse.incident</field>
+            <field name="view_mode">kanban,form</field>
+            <field name="help" type="html">
+                <p class="o_view_nocontent_smiling_face">
+                    No incidents found. Create a new one!
+                </p>
+            </field>
+        </record>
+
+        <!-- 3. القائمة الفرعية (تظهر كخيار منفصل تحت القائمة الرئيسية) -->
+        <menuitem id="menu_hse_incident_kanban" 
+                  name="Kanban Board" 
+                  parent="menu_hse_root_simple" 
+                  action="action_hse_incident_kanban" 
+                  sequence="20"/>
+    </data>
+</odoo>

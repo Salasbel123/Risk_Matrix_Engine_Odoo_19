@@ -1,0 +1,5 @@
+id,name,model_id,group_id/id,operation,domain
+access_hse_incident_user,hse.incident.user,hse.incident,Risk_Matrix_Engine.group_hse_user,cru,"[('create_uid', '=', user.id)]"
+access_hse_incident_manager,hse.incident.manager,hse.incident,Risk_Matrix_Engine.group_hse_manager,crud,
+access_hse_incident_image_wizard_user,wizard.user,hse.incident.image.wizard,Risk_Matrix_Engine.group_hse_user,crud,
+access_hse_incident_image_wizard_manager,wizard.manager,hse.incident.image.wizard,Risk_Matrix_Engine.group_hse_manager,crud,

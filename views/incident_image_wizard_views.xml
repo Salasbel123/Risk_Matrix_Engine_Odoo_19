@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_hse_incident_image_wizard_form" model="ir.ui.view">
+        <field name="name">hse.incident.image.wizard.form</field>
+        <field name="model">hse.incident.image.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Incident Images">
+                <sheet>
+                    <field name="incident_ids" readonly="1">
+                        <list>
+                            <field name="description" string="Description"/>
+                            <field name="risk_level" string="Risk Level" widget="badge"/>
+                            <field name="image" widget="image" options="{'size': [400, 400]}"/>
+                        </list>
+                    </field>
+                </sheet>
+                <footer>
+                    <button string="Close" class="btn-secondary" special="cancel"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_hse_incident_image_wizard" model="ir.actions.act_window">
+        <field name="name">View Incident Images</field>
+        <field name="res_model">hse.incident.image.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <field name="binding_model_id" ref="model_hse_incident"/>
+        <field name="binding_view_types">list,form</field>
+    </record>
+</odoo>

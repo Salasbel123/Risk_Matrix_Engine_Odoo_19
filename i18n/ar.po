@@ -1,0 +1,538 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* Risk_Matrix_Engine
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 20.1a1\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-15 07:20+0000\n"
+"PO-Revision-Date: 2026-11-15 07:20+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.module.module,description:base.module_Risk_Matrix_Engine
+msgid ""
+"\n"
+"Health, Safety, and Environment (HSE) Management System\n"
+"=======================================================\n"
+"This module provides a comprehensive solution to track and manage safety incidents.\n"
+"\n"
+"Key Features:\n"
+"-------------\n"
+"* Automated Risk Matrix (Probability x Severity).\n"
+"* Automated Risk Level and Color Indexing.\n"
+"* Corrective and Preventive Actions (CAPA) tracking.\n"
+"* REST API Endpoint for external incident reporting (IoT / Mobile).\n"
+"* Chatter integration for audit trails and activity scheduling.\n"
+msgstr ""
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields.selection,name:Risk_Matrix_Engine.selection__hse_incident__severity__1
+msgid "1 - Negligible (طفيف)"
+msgstr "طفيف"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields.selection,name:Risk_Matrix_Engine.selection__hse_incident__probability__1
+msgid "1 - Rare (نادر)"
+msgstr "نادر"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields.selection,name:Risk_Matrix_Engine.selection__hse_incident__severity__2
+msgid "2 - Minor (بسيط)"
+msgstr "بسيط"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields.selection,name:Risk_Matrix_Engine.selection__hse_incident__probability__2
+msgid "2 - Unlikely (غير محتمل)"
+msgstr "غير محتمل"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields.selection,name:Risk_Matrix_Engine.selection__hse_incident__severity__3
+msgid "3 - Moderate (متوسط)"
+msgstr "متوسط"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields.selection,name:Risk_Matrix_Engine.selection__hse_incident__probability__3
+msgid "3 - Possible (ممكن)"
+msgstr "ممكن"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields.selection,name:Risk_Matrix_Engine.selection__hse_incident__probability__4
+msgid "4 - Likely (محتمل)"
+msgstr "محتمل"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields.selection,name:Risk_Matrix_Engine.selection__hse_incident__severity__4
+msgid "4 - Major (كبير)"
+msgstr "كبير"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields.selection,name:Risk_Matrix_Engine.selection__hse_incident__probability__5
+msgid "5 - Almost Certain (شبه مؤكد)"
+msgstr "شبه مؤكد"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields.selection,name:Risk_Matrix_Engine.selection__hse_incident__severity__5
+msgid "5 - Catastrophic (كارثي)"
+msgstr "كارثي"
+
+#. module: Risk_Matrix_Engine
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.report_hse_incident_document
+msgid "<strong>Escalated</strong>"
+msgstr "<strong>تم التصعيد</strong>"
+
+#. module: Risk_Matrix_Engine
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.report_hse_incident_document
+msgid "<strong>Risk Level</strong>"
+msgstr "<strong>مستوى الخطر</strong>"
+
+#. module: Risk_Matrix_Engine
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.report_hse_incident_document
+msgid "<strong>Status</strong>"
+msgstr "<strong>الحالة</strong>"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__message_needaction
+msgid "Action Needed"
+msgstr "إجراء مطلوب"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__activity_ids
+msgid "Activities"
+msgstr "الأنشطة"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "زخرفة استثناء النشاط"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__activity_plans_ids
+msgid "Activity Plans"
+msgstr "خطط الأنشطة"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__activity_state
+msgid "Activity State"
+msgstr "حالة النشاط"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "أيقونة نوع النشاط"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.module.module,summary:base.module_Risk_Matrix_Engine
+msgid ""
+"Advanced HSE Incident Tracker with Automated Risk Matrix and API Gateway"
+msgstr ""
+"متتبع حوادث الصحة والسلامة والبيئة المتقدم مع مصفوفة المخاطر الآلية وبوابة واجهة برمجة التطبيقات"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__message_attachment_count
+msgid "Attachment Count"
+msgstr "عدد المرفقات"
+
+#. module: Risk_Matrix_Engine
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.view_hse_incident_image_wizard_form
+msgid "Close"
+msgstr "إغلاق"
+
+#. module: Risk_Matrix_Engine
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.view_hse_incident_form_simple
+msgid "Close Incident"
+msgstr "إغلاق الحادث"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields.selection,name:Risk_Matrix_Engine.selection__hse_incident__state__closed
+msgid "Closed (مغلق)"
+msgstr "مغلق"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__color
+msgid "Color Index"
+msgstr "مؤشر اللون"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__create_uid
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident_image_wizard__create_uid
+msgid "Created by"
+msgstr "أنشئ بواسطة"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__create_date
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident_image_wizard__create_date
+msgid "Created on"
+msgstr "أنشئ في"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__description
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.report_hse_incident_document
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.view_hse_incident_image_wizard_form
+msgid "Description"
+msgstr "الوصف"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__display_name
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident_image_wizard__display_name
+msgid "Display Name"
+msgstr "اسم العرض"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields.selection,name:Risk_Matrix_Engine.selection__hse_incident__state__draft
+msgid "Draft (مسودة)"
+msgstr "مسودة"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__is_escalated
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.view_hse_incident_form_simple
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.view_hse_incident_tree_simple
+msgid "Escalated"
+msgstr "تم التصعيد"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields.selection,name:Risk_Matrix_Engine.selection__hse_incident__risk_level__extreme
+msgid "Extreme (شديد الخطورة)"
+msgstr "شديد الخطورة"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__message_follower_ids
+msgid "Followers"
+msgstr "المتابعون"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "المتابعون (الشركاء)"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model,name:Risk_Matrix_Engine.model_hse_incident
+msgid "HSE Incident Tracker"
+msgstr "متتبع حوادث الصحة والسلامة والبيئة"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.ui.menu,name:Risk_Matrix_Engine.menu_hse_root_simple
+msgid "HSE Management"
+msgstr "إدارة الصحة والسلامة والبيئة"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.module.module,shortdesc:base.module_Risk_Matrix_Engine
+msgid "HSE Management: Incident Tracker"
+msgstr "إدارة الصحة والسلامة والبيئة: متتبع الحوادث"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.actions.server,name:Risk_Matrix_Engine.ir_cron_auto_escalate_incidents_ir_actions_server
+msgid "HSE: Auto Escalate Overdue Incidents"
+msgstr "الصحة والسلامة والبيئة: التصعيد التلقائي للحوادث المتأخرة"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__has_message
+msgid "Has Message"
+msgstr "يحتوي على رسالة"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields.selection,name:Risk_Matrix_Engine.selection__hse_incident__risk_level__high
+msgid "High (عالي)"
+msgstr "عالي"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__id
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident_image_wizard__id
+msgid "ID"
+msgstr "المعرف"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__activity_exception_icon
+msgid "Icon"
+msgstr "أيقونة"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,help:Risk_Matrix_Engine.field_hse_incident__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "أيقونة للإشارة إلى نشاط مستثنى."
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,help:Risk_Matrix_Engine.field_hse_incident__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "إذا تم تحديده، فهناك رسائل جديدة تتطلب انتباهك."
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,help:Risk_Matrix_Engine.field_hse_incident__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "إذا تم تحديده، فهناك خطأ في تسليم بعض الرسائل."
+
+#. module: Risk_Matrix_Engine
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.view_hse_incident_activity
+msgid "Incident Activities"
+msgstr "أنشطة الحادث"
+
+#. module: Risk_Matrix_Engine
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.view_hse_incident_form_simple
+msgid "Incident Details"
+msgstr "تفاصيل الحادث"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__image
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.report_hse_incident_document
+msgid "Incident Image"
+msgstr "صورة الحادث"
+
+#. module: Risk_Matrix_Engine
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.view_hse_incident_image_wizard_form
+msgid "Incident Images"
+msgstr "صور الحادث"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model,name:Risk_Matrix_Engine.model_hse_incident_image_wizard
+msgid "Incident Images Wizard"
+msgstr "معالج صور الحوادث"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__location_id
+msgid "Incident Location"
+msgstr "موقع الحادث"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.actions.report,name:Risk_Matrix_Engine.action_report_hse_incident
+msgid "Incident PDF Report"
+msgstr "تقرير الحادث بصيغة PDF"
+
+#. module: Risk_Matrix_Engine
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.report_hse_incident_document
+msgid "Incident Report:"
+msgstr "تقرير الحادث:"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.actions.act_window,name:Risk_Matrix_Engine.action_hse_incident_simple
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident_image_wizard__incident_ids
+#: model:ir.ui.menu,name:Risk_Matrix_Engine.menu_hse_incident_simple
+msgid "Incidents"
+msgstr "الحوادث"
+
+#. module: Risk_Matrix_Engine
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.view_hse_incident_pivot
+msgid "Incidents Pivot Analysis"
+msgstr "التحليل المحوري للحوادث"
+
+#. module: Risk_Matrix_Engine
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.view_hse_incident_graph
+msgid "Incidents Risk Analysis"
+msgstr "تحليل مخاطر الحوادث"
+
+#. module: Risk_Matrix_Engine
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.view_hse_incident_calendar
+msgid "Incidents Timeline"
+msgstr "المخطط الزمني للحوادث"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__message_is_follower
+msgid "Is Follower"
+msgstr "هل هو متابع"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.actions.act_window,name:Risk_Matrix_Engine.action_hse_incident_kanban
+#: model:ir.ui.menu,name:Risk_Matrix_Engine.menu_hse_incident_kanban
+msgid "Kanban Board"
+msgstr "لوحة كانبان"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__write_uid
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident_image_wizard__write_uid
+msgid "Last Updated by"
+msgstr "آخر تحديث بواسطة"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__write_date
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident_image_wizard__write_date
+msgid "Last Updated on"
+msgstr "آخر تحديث في"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields.selection,name:Risk_Matrix_Engine.selection__hse_incident__risk_level__low
+msgid "Low (منخفض)"
+msgstr "منخفض"
+
+#. module: Risk_Matrix_Engine
+#: model:res.groups,name:Risk_Matrix_Engine.group_hse_manager
+msgid "Manager"
+msgstr "مدير"
+
+#. module: Risk_Matrix_Engine
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.view_hse_incident_form_simple
+msgid "Mark as Resolved"
+msgstr "وضع علامة كـ 'تمت المعالجة'"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,help:Risk_Matrix_Engine.field_hse_incident__activity_type_icon
+msgid "Material Symbols icon e.g. checklist"
+msgstr "أيقونة رموز المواد، مثل: قائمة التحقق"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields.selection,name:Risk_Matrix_Engine.selection__hse_incident__risk_level__medium
+msgid "Medium (متوسط)"
+msgstr "متوسط"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__message_has_error
+msgid "Message Delivery error"
+msgstr "خطأ في تسليم الرسالة"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__message_ids
+msgid "Messages"
+msgstr "الرسائل"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "الموعد النهائي لنشاطي"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "الموعد النهائي للنشاط التالي"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__activity_summary
+msgid "Next Activity Summary"
+msgstr "ملخص النشاط التالي"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__activity_type_id
+msgid "Next Activity Type"
+msgstr "نوع النشاط التالي"
+
+#. module: Risk_Matrix_Engine
+#: model_terms:ir.actions.act_window,help:Risk_Matrix_Engine.action_hse_incident_kanban
+msgid "No incidents found. Create a new one!"
+msgstr "لم يتم العثور على حوادث. أنشئ حادثًا جديدًا!"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__message_needaction_counter
+msgid "Number of Actions"
+msgstr "عدد الإجراءات"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__message_has_error_counter
+msgid "Number of errors"
+msgstr "عدد الأخطاء"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,help:Risk_Matrix_Engine.field_hse_incident__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "عدد الرسائل التي تتطلب إجراءً"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,help:Risk_Matrix_Engine.field_hse_incident__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "عدد الرسائل التي بها خطأ في التسليم"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__probability
+msgid "Probability"
+msgstr "الاحتمالية"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__name
+msgid "Reference"
+msgstr "المرجع"
+
+#. module: Risk_Matrix_Engine
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.view_hse_incident_form_simple
+msgid "Reset to Draft"
+msgstr "إعادة التعيين كمسودة"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields.selection,name:Risk_Matrix_Engine.selection__hse_incident__state__resolved
+msgid "Resolved (تمت المعالجة)"
+msgstr "تمت المعالجة"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__activity_user_id
+msgid "Responsible User"
+msgstr "المستخدم المسؤول"
+
+#. module: Risk_Matrix_Engine
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.view_hse_incident_form_simple
+msgid "Risk Assessment"
+msgstr "تقييم المخاطر"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__risk_level
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.view_hse_incident_image_wizard_form
+msgid "Risk Level"
+msgstr "مستوى الخطر"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__risk_score
+msgid "Risk Score"
+msgstr "درجة الخطر"
+
+#. module: Risk_Matrix_Engine
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.view_hse_incident_kanban
+msgid "Risk Score:"
+msgstr "درجة الخطر:"
+
+#. module: Risk_Matrix_Engine
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.view_hse_incident_form_simple
+msgid "Select Location / Partner..."
+msgstr "اختر الموقع / الشريك..."
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__severity
+msgid "Severity"
+msgstr "الشدة"
+
+#. module: Risk_Matrix_Engine
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.view_hse_incident_form_simple
+msgid "Start Investigation"
+msgstr "بدء التحقيق"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,field_description:Risk_Matrix_Engine.field_hse_incident__state
+msgid "Status"
+msgstr "الحالة"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,help:Risk_Matrix_Engine.field_hse_incident__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"الحالة بناءً على الأنشطة\n"
+"متأخر: تجاوز تاريخ الاستحقاق\n"
+"اليوم: تاريخ النشاط هو اليوم\n"
+"مخطط: أنشطة مستقبلية."
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields,help:Risk_Matrix_Engine.field_hse_incident__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "نوع النشاط المستثنى في السجل."
+
+#. module: Risk_Matrix_Engine
+#: model:ir.model.fields.selection,name:Risk_Matrix_Engine.selection__hse_incident__state__investigating
+msgid "Under Investigation (قيد التحقيق)"
+msgstr "قيد التحقيق"
+
+#. module: Risk_Matrix_Engine
+#: model:res.groups,name:Risk_Matrix_Engine.group_hse_user
+msgid "User / Reporter"
+msgstr "مستخدم / مُبلّغ"
+
+#. module: Risk_Matrix_Engine
+#: model_terms:ir.ui.view,arch_db:Risk_Matrix_Engine.view_hse_incident_tree_simple
+msgid "View Image"
+msgstr "عرض الصورة"
+
+#. module: Risk_Matrix_Engine
+#: model:ir.actions.act_window,name:Risk_Matrix_Engine.action_hse_incident_image_wizard
+msgid "View Incident Images"
+msgstr "عرض صور الحادث"

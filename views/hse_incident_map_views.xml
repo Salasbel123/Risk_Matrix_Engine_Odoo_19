@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_hse_incident_map" model="ir.ui.view">
+        <field name="name">hse.incident.map</field>
+        <field name="model">hse.incident</field>
+        <field name="arch" type="xml">
+            <!-- res_partner: الحقل الذي سيجلب منه أودو الإحداثيات -->
+            <!-- routing: لإظهار زر "Get Directions" للوصول للحادث -->
+            <map res_partner="location_id" routing="1">
+                <field name="name" string="Incident Title"/>
+                <field name="risk_level"/>
+                <field name="state"/>
+            </map>
+        </field>
+    </record>
+</odoo>

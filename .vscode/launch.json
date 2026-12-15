@@ -1,0 +1,21 @@
+{
+    "configurations": [
+        {
+            "name": "Odoo 19",
+            "type": "python",
+            "request": "launch",
+            "stopOnEntry": false,
+            "console": "integratedTerminal",
+            "program": "D:\\odoo\\odoo19\\odoo-bin",
+            "args": [
+                "--config=${workspaceFolder}\\.vscode\\odoo.conf",
+                "-d",
+                "HSE-db5",
+                // "-i",
+                // "base,mail,Risk_Matrix_Engine",
+                "-u",
+                     "Risk_Matrix_Engine"
+            ]
+        }
+    ]
+}
